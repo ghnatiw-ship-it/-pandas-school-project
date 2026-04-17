@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pandas | Gallery and Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body data-page="gallery" data-prev="babies.html" data-next="index.html">
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">
+          <span class="brand-badge">🐼</span>
+          <span class="brand-text">
+            <small>Jack Hnatiw Project</small>
+            <strong>Panda World</strong>
+          </span>
+        </a>
+        <nav class="nav-links">
+          <a data-page-link="home" href="index.html">Home</a>
+          <a data-page-link="where" href="where.html">Where</a>
+          <a data-page-link="food" href="food.html">Food</a>
+          <a data-page-link="body" href="body.html">Body</a>
+          <a data-page-link="saving" href="saving.html">Saving Pandas</a>
+          <a data-page-link="babies" href="babies.html">Babies</a>
+          <a data-page-link="gallery" href="gallery.html">Gallery + Quiz</a>
+        </nav>
+      </header>
+
+      <section class="hero reveal">
+        <div class="hero-copy">
+          <span class="eyebrow">Page 7 of 7</span>
+          <h1>Pictures, quiz, and sources</h1>
+          <p>
+            This last page has a panda photo gallery, a short quiz, and the main sources used
+            to build the presentation website.
+          </p>
+          <div class="hero-badges">
+            <span>📸 Picture gallery</span>
+            <span>❓ Fun quiz</span>
+            <span>🔎 Source list</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/images/panda-tree.jpg" alt="A giant panda relaxing in a tree">
+          <div class="hero-bubble">You made it to the last page. Time for a panda quiz!</div>
+        </div>
+      </section>
+
+      <section class="gallery-grid">
+        <article class="picture-card reveal">
+          <img src="assets/images/panda-bamboo.jpg" alt="Panda eating bamboo">
+          <h3>Lunch time</h3>
+          <p>Pandas spend many hours each day eating bamboo.</p>
+        </article>
+        <article class="picture-card reveal">
+          <img src="assets/images/panda-chengdu.jpg" alt="Panda holding bamboo">
+          <h3>Strong paws</h3>
+          <p>Pandas hold bamboo with their paws and thumb-like wrist bones.</p>
+        </article>
+        <article class="picture-card reveal">
+          <img src="assets/images/panda-cub.jpg" alt="Panda cub">
+          <h3>Baby panda</h3>
+          <p>Baby pandas are tiny and need lots of care from their mothers.</p>
+        </article>
+        <article class="picture-card reveal">
+          <img src="assets/images/panda-tree.jpg" alt="Panda in a tree">
+          <h3>Climber</h3>
+          <p>Pandas can climb trees, especially when they are young.</p>
+        </article>
+      </section>
+
+      <section class="two-col">
+        <article class="quiz-card reveal">
+          <h3>Panda quiz</h3>
+          <p>Question 1: Which country are giant pandas from?</p>
+          <div class="quiz-options">
+            <button class="quiz-option" data-target="quiz-one" data-message="Giant pandas come from China." data-correct="true">China</button>
+            <button class="quiz-option" data-target="quiz-one" data-message="Pandas do not come from Canada." data-correct="false">Canada</button>
+            <button class="quiz-option" data-target="quiz-one" data-message="Pandas do not come from Brazil." data-correct="false">Brazil</button>
+          </div>
+          <div id="quiz-one" class="quiz-result" aria-live="polite"></div>
+
+          <p>Question 2: What do giant pandas mostly eat?</p>
+          <div class="quiz-options">
+            <button class="quiz-option" data-target="quiz-two" data-message="That is right. Bamboo is their main food." data-correct="true">Bamboo</button>
+            <button class="quiz-option" data-target="quiz-two" data-message="Fish is not their main food." data-correct="false">Fish</button>
+            <button class="quiz-option" data-target="quiz-two" data-message="Cake would be a funny answer, but no." data-correct="false">Cake</button>
+          </div>
+          <div id="quiz-two" class="quiz-result" aria-live="polite"></div>
+
+          <p>Question 3: Which part helps a panda hold bamboo?</p>
+          <div class="quiz-options">
+            <button class="quiz-option" data-target="quiz-three" data-message="Yes. A panda has a wrist bone that works like a thumb." data-correct="true">A thumb-like wrist bone</button>
+            <button class="quiz-option" data-target="quiz-three" data-message="Its tail does not hold bamboo." data-correct="false">Its tail</button>
+            <button class="quiz-option" data-target="quiz-three" data-message="Its ears help it hear, not hold food." data-correct="false">Its ears</button>
+          </div>
+          <div id="quiz-three" class="quiz-result" aria-live="polite"></div>
+
+          <p>Question 4: Where do giant pandas live?</p>
+          <div class="quiz-options">
+            <button class="quiz-option" data-target="quiz-four" data-message="Correct. They live in cool mountain forests in China." data-correct="true">Mountain forests in China</button>
+            <button class="quiz-option" data-target="quiz-four" data-message="Pandas do not live in the ocean." data-correct="false">The ocean</button>
+            <button class="quiz-option" data-target="quiz-four" data-message="The desert is too dry for pandas." data-correct="false">The desert</button>
+          </div>
+          <div id="quiz-four" class="quiz-result" aria-live="polite"></div>
+
+          <p>Question 5: What is the panda's conservation status now?</p>
+          <div class="quiz-options">
+            <button class="quiz-option" data-target="quiz-five" data-message="Right. Giant pandas are now listed as vulnerable." data-correct="true">Vulnerable</button>
+            <button class="quiz-option" data-target="quiz-five" data-message="They are no longer listed as endangered." data-correct="false">Endangered</button>
+            <button class="quiz-option" data-target="quiz-five" data-message="Extinct would mean there are none left, which is not true." data-correct="false">Extinct</button>
+          </div>
+          <div id="quiz-five" class="quiz-result" aria-live="polite"></div>
+        </article>
+
+        <article class="footer-card reveal">
+          <h3>Big ideas from this project</h3>
+          <ul class="check-list">
+            <li>Pandas live in mountain forests in China.</li>
+            <li>They mostly eat bamboo.</li>
+            <li>They have special body parts for holding and chewing bamboo.</li>
+            <li>People helped pandas come back from endangered to vulnerable.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="footer-grid">
+        <article class="footer-card reveal">
+          <h3>Sources</h3>
+          <ul class="sources-list">
+            <li><a href="https://nationalzoo.si.edu/animals/giant-panda">Smithsonian National Zoo: Giant Panda</a></li>
+            <li><a href="https://nationalzoo.si.edu/animals/giant-panda-faqs">Smithsonian National Zoo: Giant Panda FAQs</a></li>
+            <li><a href="https://www.worldwildlife.org/species/giant-panda">WWF: Giant Panda</a></li>
+            <li><a href="https://wwf.panda.org/discover/our_focus/wildlife_practice/profiles/mammals/giant_panda/panda/where_panda_lives_habitat">WWF: Habitat of the Panda</a></li>
+            <li><a href="https://www.fws.gov/cites/species/giant-panda">U.S. Fish and Wildlife Service: Giant Panda</a></li>
+            <li><a href="https://www.nationalgeographic.com/animals/mammals/facts/giant-panda">National Geographic: Giant Panda</a></li>
+          </ul>
+        </article>
+        <article class="footer-card reveal">
+          <h3>Photo credits</h3>
+          <p>Local project images were downloaded from Wikimedia Commons for classroom presentation use and credited on the source pages:</p>
+          <ul class="sources-list">
+            <li><a href="https://commons.wikimedia.org/wiki/File:Giant_panda_eating_bamboo.jpg">Giant panda eating bamboo</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Giant_Panda_(48341594941).jpg">Giant Panda (48341594941)</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Panda_Cub_(4274178216).jpg">Panda Cub (4274178216)</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Giant_Panda_in_a_Tree_(4236662158).jpg">Giant Panda in a Tree</a></li>
+          </ul>
+          <p>Project folder: <code>/Users/grahamhnatiw/Local/Pandas</code></p>
+        </article>
+      </section>
+
+      <section class="donation-card reveal">
+        <h3>Take action for pandas</h3>
+        <p>
+          Pandas still need protected forests and connected habitats. If you want to help after reading
+          this project, you can support WWF's conservation work.
+        </p>
+        <a class="donation-button" href="https://donate.panda.org/" target="_blank" rel="noreferrer">Support panda conservation →</a>
+      </section>
+
+      <section class="page-nav reveal" aria-label="Page navigation">
+        <div>
+          <span class="page-nav-label">Page Navigation</span>
+          <strong>Page 7 of 7</strong>
+        </div>
+        <div class="page-nav-actions">
+          <a class="secondary" href="babies.html">← Page 6</a>
+          <a href="index.html">Back to Page 1</a>
+        </div>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
